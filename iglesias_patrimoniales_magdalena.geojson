@@ -1,0 +1,125 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.211194444444,
+          11.243416666667
+        ]
+      },
+      "properties": {
+        "codigo_bic": "01-01-01-03-47-001-000004",
+        "nombre": "Catedral Basílica de Santa Marta",
+        "departamento": "Magdalena",
+        "municipio": "Santa Marta",
+        "sector": "Centro histórico",
+        "ambito": "Nacional",
+        "acto_declaratoria": "Resolución 0455 de 21 de diciembre de 2022",
+        "anio_declaratoria": 2022,
+        "fuente_declaratoria": "https://mincultura.gov.co/direcciones/patrimonio-y-memoria/Documents/BICNAL-LICBIC/LISTA%20DE%20BIENES%20DE%20INTER%C3%89S%20CULTURAL%20DEL%20%C3%81MBITO%20NACIONAL_marzo2026.pdf#page=40",
+        "pagina_fuente": 40,
+        "fecha_verificacion": "2026-12-05",
+        "categoria": "Iglesias patrimoniales",
+        "latitud": 11.243416666667,
+        "longitud": -74.211194444444,
+        "fuente_ubicacion": "https://es.wikipedia.org/wiki/Catedral_bas%C3%ADlica_de_Santa_Marta",
+        "precision": "punto de referencia publicado",
+        "estado_ubicacion": "referencia publicada; no levantamiento topográfico",
+        "fecha_consulta_ubicacion": "2026-12-05T13:24:18.223674+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.16447,
+          11.2283
+        ]
+      },
+      "properties": {
+        "codigo_bic": "01-01-01-03-47-001-000001",
+        "nombre": "Capilla de San Jerónimo",
+        "departamento": "Magdalena",
+        "municipio": "Santa Marta",
+        "sector": "Mamatoco",
+        "ambito": "Nacional",
+        "acto_declaratoria": "Resolución 1686 del 1 de diciembre de 2004",
+        "anio_declaratoria": 2004,
+        "fuente_declaratoria": "https://mincultura.gov.co/direcciones/patrimonio-y-memoria/Documents/BICNAL-LICBIC/LISTA%20DE%20BIENES%20DE%20INTER%C3%89S%20CULTURAL%20DEL%20%C3%81MBITO%20NACIONAL_marzo2026.pdf#page=40",
+        "pagina_fuente": 40,
+        "fecha_verificacion": "2026-12-05",
+        "categoria": "Iglesias patrimoniales",
+        "latitud": 11.2283,
+        "longitud": -74.16447,
+        "fuente_ubicacion": "https://mapcarta.com/es/W597080781",
+        "precision": "centro aproximado del edificio OSM",
+        "estado_ubicacion": "referencia publicada; no levantamiento topográfico",
+        "fecha_consulta_ubicacion": "2026-12-05T13:24:18.223688+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.19016,
+          11.26766
+        ]
+      },
+      "properties": {
+        "codigo_bic": "01-01-01-03-47-001-000002",
+        "nombre": "Iglesia de San Francisco de Asís",
+        "departamento": "Magdalena",
+        "municipio": "Santa Marta",
+        "sector": "Taganga",
+        "ambito": "Nacional",
+        "acto_declaratoria": "Decreto 481 del 13 de marzo de 1996",
+        "anio_declaratoria": 1996,
+        "fuente_declaratoria": "https://mincultura.gov.co/direcciones/patrimonio-y-memoria/Documents/BICNAL-LICBIC/LISTA%20DE%20BIENES%20DE%20INTER%C3%89S%20CULTURAL%20DEL%20%C3%81MBITO%20NACIONAL_marzo2026.pdf#page=40",
+        "pagina_fuente": 40,
+        "fecha_verificacion": "2026-12-05",
+        "categoria": "Iglesias patrimoniales",
+        "latitud": 11.26766,
+        "longitud": -74.19016,
+        "fuente_ubicacion": "https://mapcarta.com/es/W274965543",
+        "precision": "centro aproximado del edificio OSM",
+        "estado_ubicacion": "referencia publicada; no levantamiento topográfico",
+        "fecha_consulta_ubicacion": "2026-12-05T13:24:18.223691+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.86218750000002,
+          9.8975625
+        ]
+      },
+      "properties": {
+        "codigo_bic": "01-01-01-03-47-798-000001",
+        "nombre": "Templo Parroquial de San Sebastián de Tenerife",
+        "departamento": "Magdalena",
+        "municipio": "Tenerife",
+        "sector": "Plaza principal",
+        "ambito": "Nacional",
+        "acto_declaratoria": "Decreto 1912 del 2 de noviembre de 1995",
+        "anio_declaratoria": 1995,
+        "fuente_declaratoria": "https://mincultura.gov.co/direcciones/patrimonio-y-memoria/Documents/BICNAL-LICBIC/LISTA%20DE%20BIENES%20DE%20INTER%C3%89S%20CULTURAL%20DEL%20%C3%81MBITO%20NACIONAL_marzo2026.pdf#page=40",
+        "pagina_fuente": 40,
+        "fecha_verificacion": "2026-12-05",
+        "categoria": "Iglesias patrimoniales",
+        "latitud": 9.8975625,
+        "longitud": -74.86218750000002,
+        "fuente_ubicacion": "https://gcatholic.org/churches/america-south/86327",
+        "precision": "centro del Plus Code 67X7V4XQ+24 (referencia GCatholic)",
+        "estado_ubicacion": "referencia publicada; no levantamiento topográfico",
+        "fecha_consulta_ubicacion": "2026-12-05T13:24:18.223694+00:00"
+      }
+    }
+  ]
+}
