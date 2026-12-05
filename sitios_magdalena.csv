@@ -1,0 +1,11 @@
+﻿nombre,categoria,latitud,longitud,precision,departamento,municipio_reportado,pueblo_reportado,osm_tipo,osm_id,fuente,consulta_utc
+Bunkuany,arqueológico,11.2458991,-73.9874785,centro aproximado de caja envolvente,Magdalena,,,way,1348088671,https://www.openstreetmap.org/way/1348088671,2026-12-05T04:46:08.202509+00:00
+Cetigaca,indígena,10.5557302,-73.6170741,punto OSM,Magdalena,,yes,node,703472364,https://www.openstreetmap.org/node/703472364,2026-12-05T04:46:08.202509+00:00
+El Pueblito,arqueológico,11.3164108,-73.9788176,punto OSM,Magdalena,,,node,2078101668,https://www.openstreetmap.org/node/2078101668,2026-12-05T04:46:08.202509+00:00
+Indigenous Stairs,arqueológico,11.2097548,-74.098793,punto OSM,Magdalena,,,node,2268358686,https://www.openstreetmap.org/node/2268358686,2026-12-05T04:46:08.202509+00:00
+Piedra de Donama,arqueológico,11.2323759,-74.0359722,punto OSM,Magdalena,,,node,12470368105,https://www.openstreetmap.org/node/12470368105,2026-12-05T04:46:08.202509+00:00
+Pueblo indígena,indígena,10.6811455,-74.0266547,punto OSM,Magdalena,,yes,node,1745074975,https://www.openstreetmap.org/node/1745074975,2026-12-05T04:46:08.202509+00:00
+Resguardo Arhuaco de la Sierra Nevada,indígena,10.6248741,-73.6653647,centro aproximado de caja envolvente,Magdalena,,,relation,14551970,https://www.openstreetmap.org/relation/14551970,2026-12-05T04:46:08.202509+00:00
+Silvarica,indígena,10.5827666,-73.6235269,punto OSM,Magdalena,,yes,node,703472366,https://www.openstreetmap.org/node/703472366,2026-12-05T04:46:08.202509+00:00
+Teyuna,arqueológico,11.0399753,-73.9254631,centro aproximado de caja envolvente,Magdalena,,,way,1019242960,https://www.openstreetmap.org/way/1019242960,2026-12-05T04:46:08.202509+00:00
+Toyaca,indígena,10.6049022,-73.6041685,punto OSM,Magdalena,,yes,node,703472367,https://www.openstreetmap.org/node/703472367,2026-12-05T04:46:08.202509+00:00

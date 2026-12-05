@@ -1,0 +1,245 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9874785,
+          11.2458991
+        ]
+      },
+      "properties": {
+        "nombre": "Bunkuany",
+        "categoria": "arqueológico",
+        "latitud": 11.2458991,
+        "longitud": -73.9874785,
+        "precision": "centro aproximado de caja envolvente",
+        "departamento": "Magdalena",
+        "municipio_reportado": "",
+        "pueblo_reportado": "",
+        "osm_tipo": "way",
+        "osm_id": 1348088671,
+        "fuente": "https://www.openstreetmap.org/way/1348088671",
+        "consulta_utc": "2026-12-05T04:46:08.202509+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6170741,
+          10.5557302
+        ]
+      },
+      "properties": {
+        "nombre": "Cetigaca",
+        "categoria": "indígena",
+        "latitud": 10.5557302,
+        "longitud": -73.6170741,
+        "precision": "punto OSM",
+        "departamento": "Magdalena",
+        "municipio_reportado": "",
+        "pueblo_reportado": "yes",
+        "osm_tipo": "node",
+        "osm_id": 703472364,
+        "fuente": "https://www.openstreetmap.org/node/703472364",
+        "consulta_utc": "2026-12-05T04:46:08.202509+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9788176,
+          11.3164108
+        ]
+      },
+      "properties": {
+        "nombre": "El Pueblito",
+        "categoria": "arqueológico",
+        "latitud": 11.3164108,
+        "longitud": -73.9788176,
+        "precision": "punto OSM",
+        "departamento": "Magdalena",
+        "municipio_reportado": "",
+        "pueblo_reportado": "",
+        "osm_tipo": "node",
+        "osm_id": 2078101668,
+        "fuente": "https://www.openstreetmap.org/node/2078101668",
+        "consulta_utc": "2026-12-05T04:46:08.202509+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.098793,
+          11.2097548
+        ]
+      },
+      "properties": {
+        "nombre": "Indigenous Stairs",
+        "categoria": "arqueológico",
+        "latitud": 11.2097548,
+        "longitud": -74.098793,
+        "precision": "punto OSM",
+        "departamento": "Magdalena",
+        "municipio_reportado": "",
+        "pueblo_reportado": "",
+        "osm_tipo": "node",
+        "osm_id": 2268358686,
+        "fuente": "https://www.openstreetmap.org/node/2268358686",
+        "consulta_utc": "2026-12-05T04:46:08.202509+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0359722,
+          11.2323759
+        ]
+      },
+      "properties": {
+        "nombre": "Piedra de Donama",
+        "categoria": "arqueológico",
+        "latitud": 11.2323759,
+        "longitud": -74.0359722,
+        "precision": "punto OSM",
+        "departamento": "Magdalena",
+        "municipio_reportado": "",
+        "pueblo_reportado": "",
+        "osm_tipo": "node",
+        "osm_id": 12470368105,
+        "fuente": "https://www.openstreetmap.org/node/12470368105",
+        "consulta_utc": "2026-12-05T04:46:08.202509+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0266547,
+          10.6811455
+        ]
+      },
+      "properties": {
+        "nombre": "Pueblo indígena",
+        "categoria": "indígena",
+        "latitud": 10.6811455,
+        "longitud": -74.0266547,
+        "precision": "punto OSM",
+        "departamento": "Magdalena",
+        "municipio_reportado": "",
+        "pueblo_reportado": "yes",
+        "osm_tipo": "node",
+        "osm_id": 1745074975,
+        "fuente": "https://www.openstreetmap.org/node/1745074975",
+        "consulta_utc": "2026-12-05T04:46:08.202509+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6653647,
+          10.6248741
+        ]
+      },
+      "properties": {
+        "nombre": "Resguardo Arhuaco de la Sierra Nevada",
+        "categoria": "indígena",
+        "latitud": 10.6248741,
+        "longitud": -73.6653647,
+        "precision": "centro aproximado de caja envolvente",
+        "departamento": "Magdalena",
+        "municipio_reportado": "",
+        "pueblo_reportado": "",
+        "osm_tipo": "relation",
+        "osm_id": 14551970,
+        "fuente": "https://www.openstreetmap.org/relation/14551970",
+        "consulta_utc": "2026-12-05T04:46:08.202509+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6235269,
+          10.5827666
+        ]
+      },
+      "properties": {
+        "nombre": "Silvarica",
+        "categoria": "indígena",
+        "latitud": 10.5827666,
+        "longitud": -73.6235269,
+        "precision": "punto OSM",
+        "departamento": "Magdalena",
+        "municipio_reportado": "",
+        "pueblo_reportado": "yes",
+        "osm_tipo": "node",
+        "osm_id": 703472366,
+        "fuente": "https://www.openstreetmap.org/node/703472366",
+        "consulta_utc": "2026-12-05T04:46:08.202509+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9254631,
+          11.0399753
+        ]
+      },
+      "properties": {
+        "nombre": "Teyuna",
+        "categoria": "arqueológico",
+        "latitud": 11.0399753,
+        "longitud": -73.9254631,
+        "precision": "centro aproximado de caja envolvente",
+        "departamento": "Magdalena",
+        "municipio_reportado": "",
+        "pueblo_reportado": "",
+        "osm_tipo": "way",
+        "osm_id": 1019242960,
+        "fuente": "https://www.openstreetmap.org/way/1019242960",
+        "consulta_utc": "2026-12-05T04:46:08.202509+00:00"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6041685,
+          10.6049022
+        ]
+      },
+      "properties": {
+        "nombre": "Toyaca",
+        "categoria": "indígena",
+        "latitud": 10.6049022,
+        "longitud": -73.6041685,
+        "precision": "punto OSM",
+        "departamento": "Magdalena",
+        "municipio_reportado": "",
+        "pueblo_reportado": "yes",
+        "osm_tipo": "node",
+        "osm_id": 703472367,
+        "fuente": "https://www.openstreetmap.org/node/703472367",
+        "consulta_utc": "2026-12-05T04:46:08.202509+00:00"
+      }
+    }
+  ]
+}

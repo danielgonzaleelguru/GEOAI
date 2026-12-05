@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sitios del Magdalena</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <style>
+    body { margin:0; font-family:Arial,sans-serif; color:#173344; }
+    header { padding:16px 24px; background:#f4f8fa; }
+    h1 { margin:0 0 6px; font-size:24px; }
+    p { margin:4px 0; font-size:14px; }
+    #mapa { height:calc(100vh - 130px); min-height:420px; }
+    .leyenda { background:white; padding:12px; border-radius:6px; line-height:1.8; }
+    .color { display:inline-block; width:12px; height:12px; border-radius:50%; margin-right:8px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sitios del Magdalena</h1>
+    <p id="resumen"></p>
+    <p>Haz clic en un punto para consultar sus datos. Activa o desactiva categorías en el control del mapa.</p>
+    <p>Los centros aproximados representan ubicaciones de referencia, no la extensión de los territorios.</p>
+  </header>
+  <div id="mapa" aria-label="Mapa de sitios del Magdalena"></div>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    const datos = {"type": "FeatureCollection", "features": [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [-73.9874785, 11.2458991]}, "properties": {"nombre": "Bunkuany", "categoria": "arqueológico", "latitud": 11.2458991, "longitud": -73.9874785, "precision": "centro aproximado de caja envolvente", "departamento": "Magdalena", "municipio_reportado": "", "pueblo_reportado": "", "osm_tipo": "way", "osm_id": 1348088671, "fuente": "https://www.openstreetmap.org/way/1348088671", "consulta_utc": "2026-12-05T04:46:08.202509+00:00"}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [-73.6170741, 10.5557302]}, "properties": {"nombre": "Cetigaca", "categoria": "indígena", "latitud": 10.5557302, "longitud": -73.6170741, "precision": "punto OSM", "departamento": "Magdalena", "municipio_reportado": "", "pueblo_reportado": "yes", "osm_tipo": "node", "osm_id": 703472364, "fuente": "https://www.openstreetmap.org/node/703472364", "consulta_utc": "2026-12-05T04:46:08.202509+00:00"}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [-73.9788176, 11.3164108]}, "properties": {"nombre": "El Pueblito", "categoria": "arqueológico", "latitud": 11.3164108, "longitud": -73.9788176, "precision": "punto OSM", "departamento": "Magdalena", "municipio_reportado": "", "pueblo_reportado": "", "osm_tipo": "node", "osm_id": 2078101668, "fuente": "https://www.openstreetmap.org/node/2078101668", "consulta_utc": "2026-12-05T04:46:08.202509+00:00"}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [-74.098793, 11.2097548]}, "properties": {"nombre": "Indigenous Stairs", "categoria": "arqueológico", "latitud": 11.2097548, "longitud": -74.098793, "precision": "punto OSM", "departamento": "Magdalena", "municipio_reportado": "", "pueblo_reportado": "", "osm_tipo": "node", "osm_id": 2268358686, "fuente": "https://www.openstreetmap.org/node/2268358686", "consulta_utc": "2026-12-05T04:46:08.202509+00:00"}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [-74.0359722, 11.2323759]}, "properties": {"nombre": "Piedra de Donama", "categoria": "arqueológico", "latitud": 11.2323759, "longitud": -74.0359722, "precision": "punto OSM", "departamento": "Magdalena", "municipio_reportado": "", "pueblo_reportado": "", "osm_tipo": "node", "osm_id": 12470368105, "fuente": "https://www.openstreetmap.org/node/12470368105", "consulta_utc": "2026-12-05T04:46:08.202509+00:00"}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [-74.0266547, 10.6811455]}, "properties": {"nombre": "Pueblo indígena", "categoria": "indígena", "latitud": 10.6811455, "longitud": -74.0266547, "precision": "punto OSM", "departamento": "Magdalena", "municipio_reportado": "", "pueblo_reportado": "yes", "osm_tipo": "node", "osm_id": 1745074975, "fuente": "https://www.openstreetmap.org/node/1745074975", "consulta_utc": "2026-12-05T04:46:08.202509+00:00"}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [-73.6653647, 10.6248741]}, "properties": {"nombre": "Resguardo Arhuaco de la Sierra Nevada", "categoria": "indígena", "latitud": 10.6248741, "longitud": -73.6653647, "precision": "centro aproximado de caja envolvente", "departamento": "Magdalena", "municipio_reportado": "", "pueblo_reportado": "", "osm_tipo": "relation", "osm_id": 14551970, "fuente": "https://www.openstreetmap.org/relation/14551970", "consulta_utc": "2026-12-05T04:46:08.202509+00:00"}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [-73.6235269, 10.5827666]}, "properties": {"nombre": "Silvarica", "categoria": "indígena", "latitud": 10.5827666, "longitud": -73.6235269, "precision": "punto OSM", "departamento": "Magdalena", "municipio_reportado": "", "pueblo_reportado": "yes", "osm_tipo": "node", "osm_id": 703472366, "fuente": "https://www.openstreetmap.org/node/703472366", "consulta_utc": "2026-12-05T04:46:08.202509+00:00"}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [-73.9254631, 11.0399753]}, "properties": {"nombre": "Teyuna", "categoria": "arqueológico", "latitud": 11.0399753, "longitud": -73.9254631, "precision": "centro aproximado de caja envolvente", "departamento": "Magdalena", "municipio_reportado": "", "pueblo_reportado": "", "osm_tipo": "way", "osm_id": 1019242960, "fuente": "https://www.openstreetmap.org/way/1019242960", "consulta_utc": "2026-12-05T04:46:08.202509+00:00"}}, {"type": "Feature", "geometry": {"type": "Point", "coordinates": [-73.6041685, 10.6049022]}, "properties": {"nombre": "Toyaca", "categoria": "indígena", "latitud": 10.6049022, "longitud": -73.6041685, "precision": "punto OSM", "departamento": "Magdalena", "municipio_reportado": "", "pueblo_reportado": "yes", "osm_tipo": "node", "osm_id": 703472367, "fuente": "https://www.openstreetmap.org/node/703472367", "consulta_utc": "2026-12-05T04:46:08.202509+00:00"}}]};
+    const mapa = L.map('mapa').setView([10.5, -74.3], 8);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom:19, attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+    }).addTo(mapa);
+    const colores = ['#b45309','#0369a1','#7e22ce','#15803d','#be123c'];
+    const categorias = [...new Set(datos.features.map(f => f.properties?.categoria || 'Sin categoría'))].sort();
+    const capas = Object.fromEntries(categorias.map(c => [c,L.featureGroup().addTo(mapa)]));
+    const posiciones = [];
+    const escapar = valor => String(valor ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    for (const f of datos.features) {
+      if (f.geometry?.type !== 'Point') continue;
+      const [lon,lat] = f.geometry.coordinates;
+      if (!Number.isFinite(lat) || !Number.isFinite(lon) || Math.abs(lat)>90 || Math.abs(lon)>180) continue;
+      const p = f.properties || {};
+      const categoria = p.categoria || 'Sin categoría';
+      let detalle = `<strong>${escapar(p.nombre || 'Sin nombre')}</strong><br>`;
+      for (const [clave,etiqueta] of [['categoria','Categoría'],['municipio_reportado','Municipio'],['pueblo_reportado','Pueblo reportado'],['precision','Precisión']]) {
+        if (p[clave]) detalle += `${etiqueta}: ${escapar(p[clave])}<br>`;
+      }
+      detalle += `Coordenadas: ${lat.toFixed(6)}, ${lon.toFixed(6)}`;
+      if (p.fuente && /^https?:\/\//i.test(p.fuente)) detalle += `<br><a href="${escapar(p.fuente)}" target="_blank" rel="noopener noreferrer">Fuente OpenStreetMap</a>`;
+      L.circleMarker([lat,lon], {radius:7,color:'#fff',weight:2,fillColor:colores[categorias.indexOf(categoria)%colores.length],fillOpacity:0.9})
+        .bindTooltip(String(p.nombre || 'Sin nombre').replace(/[&<>"']/g, c => escapar(c)))
+        .bindPopup(detalle).addTo(capas[categoria]);
+      posiciones.push([lat,lon]);
+    }
+    if (posiciones.length) mapa.fitBounds(L.latLngBounds(posiciones),{padding:[30,30],maxZoom:14});
+    L.control.layers(null,capas,{collapsed:false}).addTo(mapa);
+    L.control.scale({imperial:false}).addTo(mapa);
+    const leyenda = L.control({position:'bottomright'});
+    leyenda.onAdd = () => {
+      const div = L.DomUtil.create('div','leyenda');
+      div.innerHTML = categorias.map((c,i) => `<span class="color" style="background:${colores[i%colores.length]}"></span>${escapar(c)} (${capas[c].getLayers().length})`).join('<br>');
+      return div;
+    };
+    leyenda.addTo(mapa);
+    document.getElementById('resumen').textContent = `${posiciones.length} puntos · Fuente: sitios_magdalena.geojson · WGS84`;
+  </script>
+</body>
+</html>
